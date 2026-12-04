@@ -1,58 +1,79 @@
-# Hi, I'm Mehdi Amiri 👋
+<div align="center">
 
-### Computer Engineering Student | Software Developer | AI Enthusiast
+# Hey, I'm Mehdi Amiri 👋
 
-I'm a Computer Engineering undergraduate interested in building software and exploring Artificial Intelligence. I enjoy learning by building projects, understanding how things work, and improving my engineering skills step by step.
+### Computer Engineering Student · Software Developer · AI Enthusiast
 
-- 🎓 Computer Engineering undergraduate
-- 💻 Interested in software development and problem solving
-- 🤖 Exploring Machine Learning and Deep Learning
-- 🛠️ Currently learning PyTorch and strengthening my Python skills
-- 🐧 Interested in Linux, development tools, and DevOps
+Building software, exploring AI, and learning by creating practical projects.
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-Mehdi--Amiriii-181717?style=flat&logo=github)](https://github.com/Mehdi-Amiriii)
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)
 
-### 🧰 Languages & Tools
-
-**Languages**
-- C++
-- C
-- Python
-
-**Frameworks & Technologies**
-- Qt
-- Git & GitHub
-- Linux
-- PyTorch (learning)
+</div>
 
 ---
 
-### 🚀 Featured Projects
+## 👨‍💻 About Me
 
-#### [Car Rental Management System](https://github.com/Mehdi-Amiriii/DS_Project-Car-Rental-System-)
-A C++ project focused on data structures and object-oriented programming, featuring:
-- AVL Tree
-- Hash Table
-- Priority Queue
+I'm an undergraduate Computer Engineering student interested in software development and Artificial Intelligence. My main programming background is in C++ and C, and I'm currently strengthening my Python skills while exploring Machine Learning and Deep Learning.
 
-#### [Mini Project](https://github.com/Mehdi-Amiriii/mini_project)
-A C++ project organized into separate `include` and `src` directories, with user, admin, and course-related components.
+- 🎓 Studying Computer Engineering
+- 💻 Interested in software engineering, problem solving, and application development
+- 🤖 Learning Machine Learning, Deep Learning, and PyTorch
+- 🐧 Working with Linux, Git, and development tools
+- 🌱 Focused on building solid fundamentals through hands-on projects
 
----
+## 🛠️ Tech Stack
 
-### 🌱 Currently Learning
+| Area | Technologies |
+|---|---|
+| Languages | C++, C, Python |
+| Frameworks & Libraries | Qt, PyTorch (learning) |
+| Tools | Git, GitHub, VS Code |
+| Environment | Linux |
 
+## 🚀 Featured Projects
+
+### [Car Rental Management System](https://github.com/Mehdi-Amiriii/DS_Project-Car-Rental-System-)
+**C++ · Data Structures · OOP**
+
+A console-based car rental application designed around manually implemented data structures and object-oriented design.
+
+- AVL Tree for car indexing and search
+- Hash Table with separate chaining for user management
+- Min-Heap priority queue for reservation scheduling
+- Doubly linked list for ordered car listing
+- Role-based workflows, rental management, and CSV backup/recovery
+
+### [Mini Project](https://github.com/Mehdi-Amiriii/mini_project)
+**C++ · Modular Project Structure**
+
+A C++ project organized into separate `include` and `src` directories, with components for users, administrators, and courses.
+
+## 📚 Currently Learning
+
+- Python for software development and AI
 - Machine Learning and Deep Learning fundamentals
 - PyTorch
-- Writing cleaner, more maintainable code
 - Linux and DevOps practices
+- Writing maintainable and well-structured code
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Mehdi-Amiriii&theme=dark&hide_border=true&background=00000000)](https://git.io/streak-stats)
+
+</div>
 
 ---
 
-### 📫 Find Me
+## 📫 Connect
 
 - GitHub: [@Mehdi-Amiriii](https://github.com/Mehdi-Amiriii)
 
----
-
-<sub>Always learning, building, and improving.</sub>
+<div align="center">
+  <sub>Always learning. Always building.</sub>
+</div>
