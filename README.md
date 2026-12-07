@@ -82,8 +82,8 @@ Console rental manager built on hand-written data structures: AVL tree indexing,
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mehdi-Amiriii&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mehdi-Amiriii&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mehdi-Amiriii&theme=tokyonight" alt="GitHub stats"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mehdi-Amiriii&theme=tokyonight" alt="Repos per language"/>
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Mehdi-Amiriii&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
