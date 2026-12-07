@@ -44,8 +44,8 @@ Desktop inventory & point-of-sale app for a computer shop: animated dashboard, p
 <tr>
 <td width="50%" valign="top">
 
-#### 🍔 [IUT-Food](https://github.com/Mehdi-Amiriii/IUT_Food)
-Campus food-ordering system (team project): a Qt client and a C++ TCP server with offline-first SQLite, live order tracking and chat, TLS and Prometheus metrics.
+#### 🍔 [IUT-Food](https://github.com/Abolfazlrwm/IUT_Food)
+Campus food-ordering system — a team project I contribute to: a Qt client and a C++ TCP server with offline-first SQLite, live order tracking and chat, TLS and Prometheus metrics.
 
 `C++17` `Qt` `SQLite` `TCP / JSON` `Docker`
 
