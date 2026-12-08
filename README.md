@@ -26,8 +26,8 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 🛒 [ReTech Store](https://github.com/Mehdi-Amiriii/retech-store)
-E-commerce platform for refurbished laptops where every device has a public **"laptop passport"** — battery health, a 12-step test report, cosmetic grade and its own photos. Cart & checkout, coupons, customer accounts with email verification, and a full admin panel.
+#### 🛒 [Laptopam Store — لپ‌تاپم](https://github.com/Mehdi-Amiriii/laptopam-store)
+E-commerce platform for refurbished laptops where every device has a public **"laptop passport"** — battery health, a 12-step test report, cosmetic grade and its own photos. Cart & checkout, coupons, customer accounts with email verification, support tickets, and a full admin panel.
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind` `FastAPI` `SQLite`
 
